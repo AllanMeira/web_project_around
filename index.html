@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Galeria de fotografias de lugares com perfil editável."
+    />
+    <title>EUA Afora</title>
+    <link rel="icon" href="./images/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./pages/index.css" />
+  </head>
+  <body class="page">
+    <header class="header">
+      <img class="header__logo" src="./images/logo.svg" alt="Around The U.S." />
+    </header>
+    <main>
+      <section class="profile" aria-label="Perfil">
+        <img
+          class="profile__avatar"
+          src="./images/avatar.jpg"
+          alt="Jacques Cousteau sorrindo, com gorro vermelho"
+        />
+        <div class="profile__info">
+          <div class="profile__heading">
+            <h1 class="profile__name">Jacques Cousteau</h1>
+            <button
+              class="profile__edit-button"
+              type="button"
+              aria-label="Editar perfil"
+            ></button>
+          </div>
+          <p class="profile__description">Explorador</p>
+        </div>
+        <button
+          class="profile__add-button"
+          type="button"
+          aria-label="Adicionar fotografia"
+        ></button>
+      </section>
+      <section class="elements" aria-label="Galeria de fotografias">
+        <ul class="elements__list">
+          <li class="card">
+            <img
+              class="card__image"
+              src="./images/yosemite.jpg"
+              alt="Vale de Yosemite com paredões de granito e floresta"
+            />
+            <div class="card__caption">
+              <h2 class="card__title">Vale de Yosemite</h2>
+              <button
+                class="card__like-button"
+                type="button"
+                aria-label="Curtir Vale de Yosemite"
+              ></button>
+            </div>
+          </li>
+          <li class="card">
+            <img
+              class="card__image"
+              src="./images/lake-louise.jpg"
+              alt="Lago Louise cercado por montanhas"
+            />
+            <div class="card__caption">
+              <h2 class="card__title">Lago Louise</h2>
+              <button
+                class="card__like-button"
+                type="button"
+                aria-label="Curtir Lago Louise"
+              ></button>
+            </div>
+          </li>
+          <li class="card">
+            <img
+              class="card__image"
+              src="./images/bald-mountains.jpg"
+              alt="Montanhas Carecas vistas do alto"
+            />
+            <div class="card__caption">
+              <h2 class="card__title">Montanhas Carecas</h2>
+              <button
+                class="card__like-button"
+                type="button"
+                aria-label="Curtir Montanhas Carecas"
+              ></button>
+            </div>
+          </li>
+          <li class="card">
+            <img
+              class="card__image"
+              src="./images/latemar.jpg"
+              alt="Picos rochosos do maciço de Latemar"
+            />
+            <div class="card__caption">
+              <h2 class="card__title">Latemar</h2>
+              <button
+                class="card__like-button"
+                type="button"
+                aria-label="Curtir Latemar"
+              ></button>
+            </div>
+          </li>
+          <li class="card">
+            <img
+              class="card__image"
+              src="./images/vanoise.jpg"
+              alt="Paisagem do Parque Nacional da Vanoise"
+            />
+            <div class="card__caption">
+              <h2 class="card__title">Parque Nacional da Vanoise</h2>
+              <button
+                class="card__like-button"
+                type="button"
+                aria-label="Curtir Parque Nacional da Vanoise"
+              ></button>
+            </div>
+          </li>
+          <li class="card">
+            <img
+              class="card__image"
+              src="./images/lago.jpg"
+              alt="Lago di Braies entre montanhas"
+            />
+            <div class="card__caption">
+              <h2 class="card__title">Lago di Braies</h2>
+              <button
+                class="card__like-button"
+                type="button"
+                aria-label="Curtir Lago di Braies"
+              ></button>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
+    <footer class="footer">
+      <p class="footer__copyright">© 2024 Around The U.S.</p>
+    </footer>
+    <div class="popup" role="dialog" aria-labelledby="popup-title">
+      <div class="popup__container">
+        <h2 class="popup__title" id="popup-title">Editar perfil</h2>
+        <form class="popup__form" name="profile-form">
+          <input
+            class="popup__input popup__input_type_name"
+            type="text"
+            name="name"
+            placeholder="Nome"
+            aria-label="Nome"
+          />
+          <input
+            class="popup__input popup__input_type_description"
+            type="text"
+            name="description"
+            placeholder="Sobre mim"
+            aria-label="Sobre mim"
+          />
+          <button class="popup__save-button" type="submit">Salvar</button>
+        </form>
+        <button
+          class="popup__close-button"
+          type="button"
+          aria-label="Fechar"
+        ></button>
+      </div>
+    </div>
+    <script src="./scripts/index.js"></script>
+  </body>
+</html>

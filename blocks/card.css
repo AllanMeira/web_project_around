@@ -1,0 +1,50 @@
+.card {
+  overflow: hidden;
+  border-radius: 10px;
+  background-color: #fff;
+  color: #000;
+}
+
+.card__image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.card__caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2px;
+  padding: 25px 17px 25px 21px;
+}
+
+.card__title {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 1.21;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.card__like-button {
+  flex-shrink: 0;
+  width: 22px;
+  height: 20px;
+  padding: 0;
+  border: 0;
+  background: url("../images/like-icon.svg") center no-repeat;
+  cursor: pointer;
+}
+
+.card__like-button:hover {
+  opacity: 0.5;
+}
+
+.card__like-button_active {
+  background-image: url("../images/like-icon-active.svg");
+}
