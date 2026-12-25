@@ -6,3 +6,23 @@
   padding: 0;
   list-style: none;
 }
+
+@media screen and (max-width: 960px) {
+  .elements {
+    padding: 0 40px;
+  }
+
+  .elements__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media screen and (max-width: 580px) {
+  .elements {
+    padding: 0 19px;
+  }
+
+  .elements__list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -6,3 +6,15 @@
 .header__logo {
   display: block;
 }
+
+@media screen and (max-width: 960px) {
+  .header {
+    padding: 45px 40px 41px;
+  }
+}
+
+@media screen and (max-width: 580px) {
+  .header {
+    padding: 28px 27px;
+  }
+}
