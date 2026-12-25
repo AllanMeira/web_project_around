@@ -23,3 +23,7 @@ Os botões de curtir e de adicionar fotografias fazem parte do layout, mas ainda
 ## Como executar
 
 Clone o repositório e abra o arquivo `index.html` no navegador.
+
+## Página publicada
+
+[EUA Afora no GitHub Pages](https://allanmeira.github.io/web_project_around/)
