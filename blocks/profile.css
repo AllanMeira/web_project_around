@@ -79,7 +79,7 @@
   }
 }
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 840px) {
   .profile {
     gap: 20px;
   }
@@ -90,6 +90,12 @@
 
   .profile__add-button {
     width: 100px;
+  }
+}
+
+@media screen and (max-width: 670px) {
+  .profile__name {
+    font-size: 22px;
   }
 }
 
@@ -108,10 +114,6 @@
   .profile__heading {
     justify-content: center;
     gap: 10px;
-  }
-
-  .profile__name {
-    font-size: 22px;
   }
 
   .profile__edit-button {
