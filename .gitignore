@@ -1,0 +1,21 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários
+*.log
+*.tmp
+*.bak
+
+# Ambiente e dependências locais
+.env
+.env.local
+node_modules/
+
+# Ferramentas de desenvolvimento
+.vscode/
+.claude/
+CLAUDE.md
+.cache/
+test-results/
+playwright-report/
