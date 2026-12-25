@@ -16,8 +16,8 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
-  padding: 25px 20px;
+  gap: 2px;
+  padding: 25px 17px 25px 21px;
 }
 
 .card__title {
@@ -34,7 +34,7 @@
 .card__like-button {
   flex-shrink: 0;
   width: 22px;
-  height: 19px;
+  height: 20px;
   padding: 0;
   border: 0;
   background: url("../images/like-icon.svg") center no-repeat;
