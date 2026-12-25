@@ -1,0 +1,105 @@
+.popup {
+  display: none;
+  position: fixed;
+  inset: 0;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.popup_opened {
+  display: flex;
+}
+
+.popup__container {
+  position: relative;
+  box-sizing: border-box;
+  width: 430px;
+  padding: 34px 36px 37px;
+  border-radius: 10px;
+  background-color: #fff;
+  color: #000;
+}
+
+.popup__title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 1.21;
+}
+
+.popup__form {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding-top: 54px;
+}
+
+.popup__input {
+  padding: 0 0 10px;
+  border: 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 0;
+  color: #000;
+  font-size: 14px;
+  line-height: 1.21;
+}
+
+.popup__input:hover {
+  border-bottom-color: #000;
+}
+
+.popup__save-button {
+  margin-top: 18px;
+  padding: 14px;
+  border: 0;
+  border-radius: 2px;
+  background-color: #000;
+  color: #fff;
+  font-size: 18px;
+  line-height: 1.22;
+  cursor: pointer;
+}
+
+.popup__save-button:hover {
+  opacity: 0.8;
+}
+
+.popup__close-button {
+  position: absolute;
+  top: -40px;
+  right: -40px;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  background: url("../images/close-icon.svg") center no-repeat;
+  cursor: pointer;
+}
+
+.popup__close-button:hover {
+  opacity: 0.6;
+}
+
+@media screen and (max-width: 580px) {
+  .popup__container {
+    width: calc(100% - 38px);
+    padding: 25px 22px;
+  }
+
+  .popup__title {
+    font-size: 18px;
+  }
+
+  .popup__form {
+    padding-top: 75px;
+  }
+
+  .popup__save-button {
+    font-size: 14px;
+  }
+
+  .popup__close-button {
+    right: 0;
+  }
+}
